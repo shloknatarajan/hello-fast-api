@@ -1,0 +1,12 @@
+[project]
+authors = ["Shlok Natarajan <shlok.natarajan@gmail.com>"]
+channels = ["conda-forge"]
+name = "hello-fast-api"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+fastapi = ">=0.116.1,<0.117"
+pydantic = ">=2.11.7,<3"
